@@ -1,0 +1,15 @@
+{
+"name": "env-genius",
+"version": "1.0.1",
+"description": "Scan project for env usage and create a .env file with detected variables and sensible defaults.",
+"main": "src/index.js",
+"type": "module",
+"bin": {
+"dotenv-doctor": "./bin/cli.js"
+},
+"keywords": ["dotenv", "env", "cli", "devtools", "utils"],
+"author": "Lokesh Shimpi",
+"license": "MIT",
+"dependencies": {}
+
+}
